@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1exc8ri9dli958DPh9WavvNEGE5UqXJU_
 """
 
-!pip install requests beautifulsoup4 pandas --upgrade
+pip install requests beautifulsoup4 pandas --upgrade
 
 import requests
 from bs4 import BeautifulSoup
@@ -62,4 +62,4 @@ print(resultado) # Muestra los primeros 10
 # Guardar a CSV (se guarda en la carpeta 'Files' de la izquierda en Colab)
 resultado.to_csv("colegios_sep_iquique.csv", index=False)
 
-!pip freeze
+pip freeze
